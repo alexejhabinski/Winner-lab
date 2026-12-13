@@ -1,0 +1,26 @@
+{
+  "name": "winner-lab",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "check:dashes": "node scripts/check-no-emdash.mjs",
+    "check": "npm run typecheck && npm test && npm run check:dashes",
+    "spike:meta": "tsx packages/meta/src/cli/spike-api.ts",
+    "import:csv": "tsx packages/meta/src/cli/import-csv.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  }
+}

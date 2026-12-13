@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+.next/
+.vercel/
+
+# Secrets: nur .env.example gehört ins Repo
+.env
+.env.*
+!.env.example
+
+# Lokale Spike-Ausgaben mit echten Kundendaten
+data/
