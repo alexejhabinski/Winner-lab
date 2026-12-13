@@ -15,6 +15,8 @@ Winner Lab zeigt SkyVisory-Kunden jede Woche, welche Meta-Ads sie stoppen, skali
 /apps/web            Next.js App (ab Phase 2)
 /packages/engine     Regel-Engine, reine Funktionen, keine I/O (ab Phase 1)
 /packages/meta       Meta-Client (nur lesend) und CSV-Import
+/packages/report     Wochenbericht als Markdown und CLI (ab Phase 1)
+/config/accounts     Konfiguration je Kunde (nur example.json im Repo)
 /supabase            Migrationen, RLS-Policies, Seed (ab Phase 2)
 /docs                plan.md, phase0.md, progress.md, rules.md
 /scripts             Repo-Hilfsskripte (z. B. Em-Dash-Prüfung)
@@ -27,6 +29,8 @@ Winner Lab zeigt SkyVisory-Kunden jede Woche, welche Meta-Ads sie stoppen, skali
 - `npm test` führt Vitest aus, `npm run typecheck` prüft TypeScript.
 - `npm run spike:meta -- --account <act_id>` zieht 30 Tage Ad-Level-Daten über die Meta API (braucht `.env`).
 - `npm run import:csv -- --file <pfad.csv> [--conversion-column "<Spalte>"]` liest einen Ads-Manager-Export.
+- `npm run report -- --account <id> --week <JJJJ-WW> [--csv <datei> | --snapshot <datei>] [--sample 10] [--out <datei.md>]` erzeugt den Wochenbericht (Konfiguration in `config/accounts/<id>.json`).
+- `npm run demo:report` zeigt den Bericht für das synthetische Demo-Konto.
 
 ## Code-Konventionen
 
