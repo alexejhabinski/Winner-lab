@@ -15,7 +15,9 @@
     "check:dashes": "node scripts/check-no-emdash.mjs",
     "check": "npm run typecheck && npm test && npm run check:dashes",
     "spike:meta": "tsx packages/meta/src/cli/spike-api.ts",
-    "import:csv": "tsx packages/meta/src/cli/import-csv.ts"
+    "import:csv": "tsx packages/meta/src/cli/import-csv.ts",
+    "report": "tsx packages/report/src/cli/report.ts",
+    "demo:report": "tsx packages/report/src/cli/report.ts --account demo --week 2026-W50 --config packages/report/demo/demo-account.json --csv packages/report/demo/demo-export.csv --sample 10"
   },
   "devDependencies": {
     "@types/node": "^22.20.8",

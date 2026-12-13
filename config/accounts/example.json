@@ -1,0 +1,15 @@
+{
+  "name": "Beispielkunde GmbH",
+  "metaAccountId": "act_000000000000000",
+  "currency": "EUR",
+  "targetEventLabel": "Käufe",
+  "conversionActionType": "omni_purchase",
+  "csv": {
+    "conversionColumn": "Purchases",
+    "conversionValueColumn": "Purchases conversion value"
+  },
+  "rules": {
+    "targetCpa": 40
+  },
+  "parents": {}
+}

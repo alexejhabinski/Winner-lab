@@ -11,3 +11,8 @@ coverage/
 
 # Lokale Spike-Ausgaben mit echten Kundendaten
 data/
+
+# Konto-Konfigurationen und Berichte enthalten Kundendaten
+config/accounts/*.json
+!config/accounts/example.json
+reports/
