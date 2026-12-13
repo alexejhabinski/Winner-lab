@@ -1,0 +1,24 @@
+{
+  "data": [
+    {
+      "ad_id": "120210000000000001",
+      "ad_name": "UGC Video - Hook Schmerzpunkt v1",
+      "adset_name": "Broad DE",
+      "campaign_name": "TOF Testing",
+      "account_currency": "EUR",
+      "date_start": "2026-12-02",
+      "date_stop": "2026-12-02",
+      "spend": "38.90",
+      "impressions": "2950",
+      "reach": "2601",
+      "actions": [
+        { "action_type": "video_view", "value": "760" },
+        { "action_type": "omni_purchase", "value": "1" }
+      ],
+      "action_values": [{ "action_type": "omni_purchase", "value": "64.90" }],
+      "outbound_clicks": [{ "action_type": "outbound_click", "value": "41" }],
+      "video_thruplay_watched_actions": [{ "action_type": "video_view", "value": "180" }]
+    }
+  ],
+  "paging": { "cursors": { "before": "MQZDZD", "after": "MgZDZD" } }
+}

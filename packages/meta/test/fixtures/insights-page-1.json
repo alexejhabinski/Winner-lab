@@ -1,0 +1,46 @@
+{
+  "data": [
+    {
+      "ad_id": "120210000000000001",
+      "ad_name": "UGC Video - Hook Schmerzpunkt v1",
+      "adset_name": "Broad DE",
+      "campaign_name": "TOF Testing",
+      "account_currency": "EUR",
+      "date_start": "2026-12-01",
+      "date_stop": "2026-12-01",
+      "spend": "41.27",
+      "impressions": "3120",
+      "reach": "2788",
+      "actions": [
+        { "action_type": "link_click", "value": "61" },
+        { "action_type": "video_view", "value": "842" },
+        { "action_type": "omni_purchase", "value": "2" },
+        { "action_type": "offsite_conversion.fb_pixel_purchase", "value": "2" }
+      ],
+      "action_values": [
+        { "action_type": "omni_purchase", "value": "129.80" },
+        { "action_type": "offsite_conversion.fb_pixel_purchase", "value": "129.80" }
+      ],
+      "outbound_clicks": [{ "action_type": "outbound_click", "value": "48" }],
+      "video_thruplay_watched_actions": [{ "action_type": "video_view", "value": "203" }]
+    },
+    {
+      "ad_id": "120210000000000002",
+      "ad_name": "Static - Testimonial Kundin",
+      "adset_name": "Broad DE",
+      "campaign_name": "TOF Testing",
+      "account_currency": "EUR",
+      "date_start": "2026-12-01",
+      "date_stop": "2026-12-01",
+      "spend": "22.10",
+      "impressions": "1904",
+      "reach": "1702",
+      "actions": [{ "action_type": "link_click", "value": "19" }],
+      "outbound_clicks": [{ "action_type": "outbound_click", "value": "15" }]
+    }
+  ],
+  "paging": {
+    "cursors": { "before": "MAZDZD", "after": "MQZDZD" },
+    "next": "https://graph.facebook.com/v27.0/act_123/insights?access_token=OLD_TOKEN_FROM_META&level=ad&time_increment=1&limit=2&after=MQZDZD"
+  }
+}
