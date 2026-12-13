@@ -1,0 +1,17 @@
+{
+  "name": "Demo Shop GmbH",
+  "currency": "EUR",
+  "targetEventLabel": "Käufe",
+  "conversionActionType": "omni_purchase",
+  "csv": {
+    "conversionColumn": "Purchases",
+    "conversionValueColumn": "Purchases conversion value"
+  },
+  "rules": {
+    "targetCpa": 40
+  },
+  "parents": {
+    "120230000000000007": "120230000000000001",
+    "120230000000000011": "120230000000000001"
+  }
+}
