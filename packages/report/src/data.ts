@@ -35,6 +35,11 @@ export function snapshotFromJson(raw: unknown): SnapshotResult {
   return { ok: true, snapshot: s as AccountSnapshot, warnings: [] };
 }
 
+/**
+ * Parents come only from the account config.
+ * UNVERIFIZIERT: A9 in docs/rules.md, whether Meta's source ad of a duplicate
+ * (AdInfo.sourceAdId) should count as parent by default.
+ */
 export function toEngineInput(snapshot: AccountSnapshot, config: AccountConfig, rules: RuleSet, week: string): EngineInput {
   const parents = config.parents;
   const ads: AdMeta[] = snapshot.ads.map((a) => ({ adId: a.adId, name: a.name, parentAdId: parents?.[a.adId] ?? null }));

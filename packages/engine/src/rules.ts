@@ -8,20 +8,21 @@ export const DEFAULT_RULES: Omit<RuleSet, 'targetCpa'> = {
   testBudgetMultiplier: 3,
   killNoResultMultiplier: 3,
   killExpensiveMultiplier: 2,
-  // Assumption, not in the plan: confirm with coaches.
+  // UNVERIFIZIERT: A1 in docs/rules.md, not in the plan; confirm with coaches.
   deteriorationMinWeekSpendMultiplier: 1,
   winnerMinConversions: 3,
   scaleConsecutiveDays: 7,
-  // Assumption: the plan says "7 Tage in Folge CPA höchstens Ziel-CPA"; see docs/rules.md.
+  // UNVERIFIZIERT: A2, the plan says "7 Tage in Folge CPA höchstens Ziel-CPA"; aggregate vs. daily is open.
   scaleMode: 'aggregate',
   fatigueMinRuntimeDays: 14,
   fatigueWindowDays: 7,
+  // UNVERIFIZIERT: 30 % is marked as an assumption in plan 6.2, check in the customer test.
   fatigueDropShare: 0.3,
-  // Assumption, not in the plan: minimum impressions for a meaningful rate.
+  // UNVERIFIZIERT: A3, not in the plan; minimum impressions for a meaningful rate.
   fatigueMinWindowImpressions: 1000,
   newConceptShareMin: 0.4,
   newConceptShareMax: 0.5,
-  // Assumption, not in the plan: protects against kills caused by broken tracking.
+  // UNVERIFIZIERT: A4, not in the plan; protects against kills caused by broken tracking.
   trackingGuardDays: 14,
   trackingGuard: true,
 };

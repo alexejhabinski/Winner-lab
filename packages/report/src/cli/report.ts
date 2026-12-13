@@ -19,7 +19,10 @@ import { snapshotFromCsv, snapshotFromJson, toEngineInput, type SnapshotResult, 
 import { formatConfigIssue, formatDataIssue, SOURCE_LABEL } from '../i18n/de';
 import { renderWeeklyReport } from '../markdown';
 
-/** Days of history loaded from the API before the week end (totals, fatigue best value). */
+/**
+ * Days of history loaded from the API before the week end (totals, fatigue best value).
+ * UNVERIFIZIERT: A10 in docs/rules.md, whether 90 days are enough as "total".
+ */
 const API_HISTORY_DAYS = 90;
 
 function fail(lines: string[]): never {

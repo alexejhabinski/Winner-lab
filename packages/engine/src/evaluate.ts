@@ -13,6 +13,9 @@
  *   9. otherwise               -> testing
  *
  * Only ads with spend in the evaluated week get a decision.
+ *
+ * UNVERIFIZIERT: the column mapping for steps 4 (former winner), 7 and 8
+ * and the fallback in step 9 are assumptions A5 to A8 in docs/rules.md.
  */
 import {
   checkKillDeterioration,
